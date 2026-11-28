@@ -50,7 +50,18 @@ import post29 from "../../assets/images/website/Instagram Posters/13-(1).webp";
 
 import post30 from "../../assets/images/website/Instagram Posters/18-(10).webp";
 
+import post32 from "../../assets/images/website/Instagram Posters/4-(4).webp";
+
 const postData = [
+  {
+    thumb: post32,
+    title: "Maternity Photoshoot Planning: When to Schedule and How to Prepare (A Guide for Cuddalore Parents-to-Be)",
+    subtitle: "Planning a maternity photoshoot? A simple guide to timing (many photographers suggest around 28 to 34 weeks), what to wear, and how to prepare, for parents-to-be in and around Cuddalore.",
+    date: "28 Nov 2026",
+    category: "Shoot Tips",
+    categoryHref: "/blog",
+    href: "/blog/maternity-photoshoot-planning-when-to-schedule-cuddalore",
+  },
   {
     thumb: blogHeroBg,
     title: "Baby Photoshoot Planning: When to Schedule and What to Expect (A Guide for Cuddalore Parents)",

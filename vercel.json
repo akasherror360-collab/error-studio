@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/blog/maternity-photoshoot-planning-when-to-schedule-cuddalore",
+      "destination": "/blog/maternity-photoshoot-planning-when-to-schedule-cuddalore.html"
+    },
+    {
       "source": "/blog/baby-photoshoot-planning-when-to-schedule-cuddalore",
       "destination": "/blog/baby-photoshoot-planning-when-to-schedule-cuddalore.html"
     },
