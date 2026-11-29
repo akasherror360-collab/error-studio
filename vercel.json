@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/blog/birthday-photography-planning-cuddalore",
+      "destination": "/blog/birthday-photography-planning-cuddalore.html"
+    },
+    {
       "source": "/blog/maternity-photoshoot-planning-when-to-schedule-cuddalore",
       "destination": "/blog/maternity-photoshoot-planning-when-to-schedule-cuddalore.html"
     },

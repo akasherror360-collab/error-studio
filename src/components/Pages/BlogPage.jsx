@@ -54,6 +54,15 @@ import post32 from "../../assets/images/website/Instagram Posters/4-(4).webp";
 
 const postData = [
   {
+    thumb: blogHeroBg,
+    title: "Birthday Photography Planning: Moments That Matter and How to Prepare (A Cuddalore Guide)",
+    subtitle: "Planning birthday photography? The moments worth capturing, home vs venue vs studio, and simple preparation tips, for families in and around Cuddalore.",
+    date: "29 Nov 2026",
+    category: "Shoot Tips",
+    categoryHref: "/blog",
+    href: "/blog/birthday-photography-planning-cuddalore",
+  },
+  {
     thumb: post32,
     title: "Maternity Photoshoot Planning: When to Schedule and How to Prepare (A Guide for Cuddalore Parents-to-Be)",
     subtitle: "Planning a maternity photoshoot? A simple guide to timing (many photographers suggest around 28 to 34 weeks), what to wear, and how to prepare, for parents-to-be in and around Cuddalore.",
