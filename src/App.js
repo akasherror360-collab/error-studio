@@ -35,6 +35,7 @@ import BlogDetails31 from './components/Pages/BlogDetails31';
 import BlogDetails32 from './components/Pages/BlogDetails32';
 import BlogDetails33 from './components/Pages/BlogDetails33';
 import BlogDetails34 from './components/Pages/BlogDetails34';
+import BlogDetails35 from './components/Pages/BlogDetails35';
 import ContactPage from './components/Pages/ContactPage';
 import ErrorPage from './components/Pages/ErrorPage';
 import Home from './components/Pages/Home';
@@ -87,6 +88,7 @@ function App() {
           <Route path="blog/maternity-photoshoot-planning-when-to-schedule-cuddalore" element={<BlogDetails32 />} />
           <Route path="blog/birthday-photography-planning-cuddalore" element={<BlogDetails33 />} />
           <Route path="blog/seemantham-valaikappu-photography-planning-cuddalore" element={<BlogDetails34 />} />
+          <Route path="blog/gruhapravesam-photography-planning-cuddalore" element={<BlogDetails35 />} />
           <Route
             path="blog/wedding-venues-in-and-around-cuddalore"
             element={<BlogDetails1 />}

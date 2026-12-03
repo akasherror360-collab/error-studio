@@ -55,6 +55,15 @@ import post32 from "../../assets/images/website/Instagram Posters/4-(4).webp";
 const postData = [
   {
     thumb: blogHeroBg,
+    title: "Housewarming (Gruhapravesam) Photography Planning: What to Expect and How to Prepare (A Cuddalore Guide)",
+    subtitle: "Planning photography for a gruhapravesam? What the housewarming ceremony involves, the moments worth capturing, and how to prepare, for families in and around Cuddalore.",
+    date: "3 Dec 2026",
+    category: "Shoot Tips",
+    categoryHref: "/blog",
+    href: "/blog/gruhapravesam-photography-planning-cuddalore",
+  },
+  {
+    thumb: blogHeroBg,
     title: "Seemantham (Valaikappu) Photography Planning: What to Expect and How to Prepare (A Cuddalore Guide)",
     subtitle: "Planning photography for a seemantham or valaikappu? What the ceremony involves, the moments worth capturing, and how to prepare, for families in and around Cuddalore.",
     date: "30 Nov 2026",

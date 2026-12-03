@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/blog/gruhapravesam-photography-planning-cuddalore",
+      "destination": "/blog/gruhapravesam-photography-planning-cuddalore.html"
+    },
+    {
       "source": "/blog/seemantham-valaikappu-photography-planning-cuddalore",
       "destination": "/blog/seemantham-valaikappu-photography-planning-cuddalore.html"
     },
