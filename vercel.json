@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/blog/ear-piercing-ceremony-kadhani-vizha-photography-planning-cuddalore",
+      "destination": "/blog/ear-piercing-ceremony-kadhani-vizha-photography-planning-cuddalore.html"
+    },
+    {
       "source": "/blog/puberty-ceremony-sadangu-photography-planning-cuddalore",
       "destination": "/blog/puberty-ceremony-sadangu-photography-planning-cuddalore.html"
     },

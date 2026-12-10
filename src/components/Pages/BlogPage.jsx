@@ -55,6 +55,15 @@ import post32 from "../../assets/images/website/Instagram Posters/4-(4).webp";
 const postData = [
   {
     thumb: blogHeroBg,
+    title: "Ear piercing ceremony photography: a planning guide for families in Cuddalore",
+    subtitle: "Planning photography for an ear piercing ceremony (kadhani vizha)? What the function involves, moments worth capturing, and how to prepare, for families in and around Cuddalore.",
+    date: "10 Dec 2026",
+    category: "Shoot Tips",
+    categoryHref: "/blog",
+    href: "/blog/ear-piercing-ceremony-kadhani-vizha-photography-planning-cuddalore",
+  },
+  {
+    thumb: blogHeroBg,
     title: "Puberty Ceremony (Sadangu) Photography: A Planning Guide for Families in Cuddalore",
     subtitle: "Planning photography for a puberty ceremony (sadangu)? What the function involves, moments worth capturing, and how to prepare, for families in and around Cuddalore.",
     date: "7 Dec 2026",
