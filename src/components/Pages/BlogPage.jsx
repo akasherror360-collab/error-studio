@@ -55,6 +55,15 @@ import post32 from "../../assets/images/website/Instagram Posters/4-(4).webp";
 const postData = [
   {
     thumb: blogHeroBg,
+    title: "Wedding album sizes explained: what 12x36, 12x30 and 12x24 actually mean",
+    subtitle: "What an album size like 12x36 actually measures, the common spread sizes, the pixel dimensions behind them, and how to choose the right book.",
+    date: "14 Dec 2026",
+    category: "Wedding Guide",
+    categoryHref: "/blog",
+    href: "/blog/wedding-album-sizes-explained-12x36-12x30-12x24",
+  },
+  {
+    thumb: blogHeroBg,
     title: "Ear piercing ceremony photography: a planning guide for families in Cuddalore",
     subtitle: "Planning photography for an ear piercing ceremony (kadhani vizha)? What the function involves, moments worth capturing, and how to prepare, for families in and around Cuddalore.",
     date: "10 Dec 2026",
@@ -458,3 +467,4 @@ export default function BlogPage() {
     </>
   );
 }
+
