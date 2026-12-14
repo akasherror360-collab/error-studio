@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/blog/wedding-album-sizes-explained-12x36-12x30-12x24",
+      "destination": "/blog/wedding-album-sizes-explained-12x36-12x30-12x24.html"
+    },
+    {
       "source": "/blog/ear-piercing-ceremony-kadhani-vizha-photography-planning-cuddalore",
       "destination": "/blog/ear-piercing-ceremony-kadhani-vizha-photography-planning-cuddalore.html"
     },
