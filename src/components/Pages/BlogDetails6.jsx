@@ -60,6 +60,9 @@ export default function BlogDetails6() {
                 <p>
                   Good album design is mostly restraint. Clean backgrounds, consistent colour, space around the photos, and no clutter. The photos should do the talking, not the decorations on the page.
                 </p>
+                <p>
+                  If you design albums yourself, we have ready-to-edit 12x36 PSD templates you can download and use: <a href="https://errorcreatives.errorstudio.in/next/store/12x36-muslim-wedding-pad/">https://errorcreatives.errorstudio.in/next/store/12x36-muslim-wedding-pad/</a>
+                </p>
 
                 <h3>Step 3: Your review before printing</h3>
                 <p>
@@ -99,3 +102,4 @@ export default function BlogDetails6() {
     </>
   );
 }
+
