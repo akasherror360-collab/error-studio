@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/blog/album-psd-files-what-to-check-before-buying",
+      "destination": "/blog/album-psd-files-what-to-check-before-buying.html"
+    },
+    {
       "source": "/blog/wedding-album-sizes-explained-12x36-12x30-12x24",
       "destination": "/blog/wedding-album-sizes-explained-12x36-12x30-12x24.html"
     },
