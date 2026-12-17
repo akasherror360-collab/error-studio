@@ -39,6 +39,7 @@ import BlogDetails35 from './components/Pages/BlogDetails35';
 import BlogDetails36 from './components/Pages/BlogDetails36';
 import BlogDetails37 from './components/Pages/BlogDetails37';
 import BlogDetails38 from './components/Pages/BlogDetails38';
+import BlogDetails39 from './components/Pages/BlogDetails39';
 import ContactPage from './components/Pages/ContactPage';
 import ErrorPage from './components/Pages/ErrorPage';
 import Home from './components/Pages/Home';
@@ -95,6 +96,7 @@ function App() {
           <Route path="blog/puberty-ceremony-sadangu-photography-planning-cuddalore" element={<BlogDetails36 />} />
           <Route path="blog/ear-piercing-ceremony-kadhani-vizha-photography-planning-cuddalore" element={<BlogDetails37 />} />
           <Route path="blog/wedding-album-sizes-explained-12x36-12x30-12x24" element={<BlogDetails38 />} />
+          <Route path="blog/album-psd-files-what-to-check-before-buying" element={<BlogDetails39 />} />
           <Route
             path="blog/wedding-venues-in-and-around-cuddalore"
             element={<BlogDetails1 />}
